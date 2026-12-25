@@ -1,22 +1,30 @@
-# VIDEO MOTION — Biblioteca Prompt Motion
+# VIDEO MOTION — Biblioteca de Prompts & Claude Skill
 
-Coleção completa de todos os prompts, skills e templates públicos extraídos de [prompt-motion.com](https://prompt-motion.com).
+Coleção completa com **342 prompts, skills e templates públicos** de motion graphics feitos com IA, reunindo duas bibliotecas curadas + uma **Claude Skill** pronta para instalar.
 
-## O que tem nesta pasta
+## 1. Prompt Motion (`prompt-motion.com`) — 248 itens
 
-- **[prompts/INDEX.md](./prompts/INDEX.md)** — Catálogo navegável com todos os **248 itens** organizados por número, título, criador, tags, stack e modelo.
-- **[prompts/](./prompts/)** — **248 arquivos Markdown individuais** (`001-*.md` até `248-*.md`), prontos para abrir e copiar (243 com Prompt, 6 com Skill).
-- **[prompts.json](./prompts.json)** — Base completa em JSON estruturado (ideal para busca, filtros ou automações).
-- **[templates/showreel.md](./templates/showreel.md)** — Template oficial *The showreel prompt* (15s, 120 BPM, HTML + Web Audio + Playwright/ffmpeg).
-- **[templates/realtime-3d.md](./templates/realtime-3d.md)** — Template oficial *The 3D template* (Three.js em arquivo único com modo `?render`).
+- **[prompts/INDEX.md](./prompts/INDEX.md)** — Catálogo navegável dos **248 itens** (243 Prompts + 6 Skills).
+- **[prompts/](./prompts/)** — Arquivos individuais `001-*.md` até `248-*.md`.
+- **[prompts.json](./prompts.json)** — Base estruturada em JSON.
+- **[templates/showreel.md](./templates/showreel.md)** — Template oficial *The showreel prompt* (15s, 120 BPM).
+- **[templates/realtime-3d.md](./templates/realtime-3d.md)** — Template oficial *The 3D template* (Three.js).
 
-## Sobre o Prompt Motion Pro (`/pro`)
+## 2. AI × Leaders (`ai-x-leaders.com/en/prompt/`) — 94 itens
 
-- Atualmente em **lista de espera (waitlist)** — ainda não está aberto para compra/acesso.
-- A proposta do Pro é uma biblioteca de peças de motion testadas (liquid glass, text reveals, card clouds, transições, layouts) conectada ao chat do Claude (`claude.ai`).
-- Preço previsto: US$ 19/mês ou US$ 149/ano (Founding members: US$ 99/ano).
-- Toda a galeria pública (os 248 itens já copiados aqui) permanece gratuita.
+- **[ai-x-leaders/prompts/INDEX.md](./ai-x-leaders/prompts/INDEX.md)** — Catálogo navegável dos **94 itens** (Motion graphics, Launch films, Explainers, Kinetic typography, Showreels — incluindo Blender, Three.js, GLSL, Python e comparações multi-modelo).
+- **[ai-x-leaders/prompts/](./ai-x-leaders/prompts/)** — Arquivos individuais `001-*.md` até `094-*.md`.
+- **[ai-x-leaders/prompts.json](./ai-x-leaders/prompts.json)** — Base estruturada em JSON.
+
+## 3. Claude Skill (`prompt-motion`)
+
+- **Claude.ai / Claude Desktop:** faça upload de [claude-skill/prompt-motion.zip](./claude-skill/prompt-motion.zip) em **Settings → Capabilities → Skills**.
+- **Claude Code (via GitHub):**
+  ```bash
+  npx skills add <seu-usuario>/<seu-repo> --skill prompt-motion
+  ```
+- **Claude Code (local):** copie [skills/prompt-motion/](./skills/prompt-motion) para `~/.claude/skills/prompt-motion`.
 
 ## Créditos
 
-Todos os vídeos, prompts e skills pertencem aos seus respectivos criadores (creditados em cada arquivo com link para o post original no X e/ou GitHub). Curadoria original: [@p4nthera_](https://x.com/p4nthera_) em [prompt-motion.com](https://prompt-motion.com).
+Todos os vídeos, prompts e skills pertencem aos seus respectivos criadores (creditados em cada arquivo com link para o post original). Fontes originais: [prompt-motion.com](https://prompt-motion.com) e [ai-x-leaders.com/en/prompt/](https://ai-x-leaders.com/en/prompt/).

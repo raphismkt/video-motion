@@ -83,3 +83,4 @@ Load these only when needed for the current task:
 - `references/templates.md` — Master prompts for **15s Showreel (120 BPM)**, **3D Realtime Three.js**, and **Product UI Launch Film**.
 - `references/recipes.md` — Battle-tested recipes by category (Product UI, Kinetic Type, 3D/WebGL, Diagrams/Data, Vertical Reels, Audio Sync) + companion open-source skills.
 - `references/catalog-index.md` — Complete 248-entry index from `prompt-motion.com` to draw style and structural inspiration from.
+- `references/ai-x-leaders-index.md` — Complete 94-entry index from `ai-x-leaders.com/en/prompt/` (covering Blender Python, Three.js, GLSL, Explainers, Launch Films, and multi-model benchmarks).
