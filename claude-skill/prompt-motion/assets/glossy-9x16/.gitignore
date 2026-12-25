@@ -1,0 +1,7 @@
+/assets/
+/vendor/
+/index.html
+/objects_test.png
+/*.mp4
+.hyperframes/
+__pycache__/

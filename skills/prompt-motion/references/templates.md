@@ -161,3 +161,22 @@ Best for: Food, beverage, cosmetics, or step-by-step physical product assembly.
 30-second 1080x1080 explainer at 100 BPM: keep the vessel/container anchored in the same spot throughout; one ingredient/step per bar with crisp liquid/level rise and clean measurements beside it; camera eases in for the finishing garnish; procedural Web Audio pour/ice/clink SFX under light music.
 </direction>
 ```
+
+---
+
+## Template 9: Glossy Objects (9:16 narrated, 15-60s)
+
+Best for: narrated Reels, personal or brand stories, announcements that must not look AI-made. Light studio ground, glossy 3D objects in the brand colour, centred type synced to the voice, tactile UI pieces, hand-drawn scribbles.
+
+Ready-to-run code: `assets/glossy-9x16/`. Read `glossy-objects-9x16.md` before building.
+
+```text
+<direction>
+Bright off-white studio gradient, broken by a few near-black scenes and one full brand-colour scene at the emotional peak. Neutrals plus ONE brand colour.
+Inter Display Medium, always centred, 2 lines at most, words landing blurred to sharp exactly when spoken, one key phrase in the brand gradient.
+Glossy clearcoat 3D objects that mean something in the line being said: one small and blurred in a top corner, one large bleeding off the opposite bottom corner, or a single hero in the centre.
+Tilted glass pills, cards, progress rings, a typed field and a hand cursor act out the sentence. One boiling scribble per scene at most.
+0.2 s camera whip out, 0.55 s whip in, direction changing every scene. No fades, particles, glow or HUD.
+Cut on the pauses of the narration. End on logo, name and call to action, held 3 to 4 s.
+</direction>
+```

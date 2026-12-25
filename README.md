@@ -7,7 +7,7 @@ Coleção completa com **342 prompts, skills e templates públicos** de motion g
 - **[prompts/INDEX.md](./prompts/INDEX.md)** — Catálogo navegável dos **248 itens** (243 Prompts + 6 Skills).
 - **[prompts/](./prompts/)** — Arquivos individuais `001-*.md` até `248-*.md`.
 - **[prompts.json](./prompts.json)** — Base estruturada em JSON.
-- **[templates/](./templates/)** — **7 templates prontos para reutilizar:**
+- **[templates/](./templates/)** — **8 templates prontos para reutilizar:**
   - [showreel.md](./templates/showreel.md) — Showreel 15s (120 BPM, loop)
   - [realtime-3d.md](./templates/realtime-3d.md) — Filme 3D em Three.js (`?render`)
   - [product-film-throughline.md](./templates/product-film-throughline.md) — Product Film / Website Showreel (*Through-line Object*)
@@ -15,6 +15,7 @@ Coleção completa com **342 prompts, skills e templates públicos** de motion g
   - [logo-reveal.md](./templates/logo-reveal.md) — Logo Reveal por montagem de fragmentos (90 BPM, 10s)
   - [business-explainer-5-scenes.md](./templates/business-explainer-5-scenes.md) — Business Explainer em 5 cenas (30s)
   - [recipe-product-explainer.md](./templates/recipe-product-explainer.md) — Recipe / Product Pour Explainer (100 BPM, 1:1)
+  - [glossy-objects-9x16.md](./templates/glossy-objects-9x16.md) — **Glossy Objects 9:16**: Reel narrado com objetos 3D brilhantes na cor da marca ([código pronto](./skills/prompt-motion/assets/glossy-9x16))
 
 ## 2. AI × Leaders (`ai-x-leaders.com/en/prompt/`) — 94 itens
 

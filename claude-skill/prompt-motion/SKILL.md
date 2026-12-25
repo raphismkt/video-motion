@@ -20,6 +20,7 @@ Turn any brief, product, URL, codebase, or idea into a deterministic, beat-synce
    | 2D Showreel, Kinetic Type, Product UI, Charts, Social Ad | **Single-file HTML/CSS/Canvas/SVG** with `window.seek(t)` + Playwright + ffmpeg `tmix` |
    | 3D Spatial / Glass / Camera-driven Film | **Single-file Three.js** (CDN, `MeshPhysicalMaterial`, `RoomEnvironment`, ACES tone mapping) with `?render&t=...` mode |
    | React Component Reuse / Codebase Product Film | **Remotion** (using the real UI components, tokens, and assets) |
+   | Narrated vertical Reel, story or announcement that must not look AI-made ("estilo Glossy", "objetos 3D brilhantes") | **Template 9 kit** in `assets/glossy-9x16/` (HyperFrames + GSAP + pre-rendered 3D sprites). Read `references/glossy-objects-9x16.md` first |
    | Timeline / Multi-track / GSAP Composition | **HyperFrames** or **HTML + GSAP** with deterministic timeline scrubbing |
 
 3. **Build Deterministically (Pure Function of Time)**
@@ -80,7 +81,8 @@ Turn any brief, product, URL, codebase, or idea into a deterministic, beat-synce
 ## 4. Bundled References
 
 Load these only when needed for the current task:
-- `references/templates.md` — Master prompts for **15s Showreel (120 BPM)**, **3D Realtime Three.js**, and **Product UI Launch Film**.
+- `references/templates.md` — 9 master prompts: **15s Showreel**, **Realtime 3D**, **Product UI Launch Film**, **Through-line Product Film**, **Social Vertical 9:16**, **Logo Reveal**, **Business Explainer**, **Recipe / Product Pour**, **Glossy Objects 9:16**.
+- `references/glossy-objects-9x16.md` + `assets/glossy-9x16/` — Build guide and runnable kit for Template 9: recolourable glossy 3D objects, UI pieces, narration sync and retiming.
 - `references/recipes.md` — Battle-tested recipes by category (Product UI, Kinetic Type, 3D/WebGL, Diagrams/Data, Vertical Reels, Audio Sync) + companion open-source skills.
 - `references/catalog-index.md` — Complete 248-entry index from `prompt-motion.com` to draw style and structural inspiration from.
 - `references/ai-x-leaders-index.md` — Complete 94-entry index from `ai-x-leaders.com/en/prompt/` (covering Blender Python, Three.js, GLSL, Explainers, Launch Films, and multi-model benchmarks).
