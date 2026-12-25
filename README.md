@@ -7,8 +7,14 @@ Coleção completa com **342 prompts, skills e templates públicos** de motion g
 - **[prompts/INDEX.md](./prompts/INDEX.md)** — Catálogo navegável dos **248 itens** (243 Prompts + 6 Skills).
 - **[prompts/](./prompts/)** — Arquivos individuais `001-*.md` até `248-*.md`.
 - **[prompts.json](./prompts.json)** — Base estruturada em JSON.
-- **[templates/showreel.md](./templates/showreel.md)** — Template oficial *The showreel prompt* (15s, 120 BPM).
-- **[templates/realtime-3d.md](./templates/realtime-3d.md)** — Template oficial *The 3D template* (Three.js).
+- **[templates/](./templates/)** — **7 templates prontos para reutilizar:**
+  - [showreel.md](./templates/showreel.md) — Showreel 15s (120 BPM, loop)
+  - [realtime-3d.md](./templates/realtime-3d.md) — Filme 3D em Three.js (`?render`)
+  - [product-film-throughline.md](./templates/product-film-throughline.md) — Product Film / Website Showreel (*Through-line Object*)
+  - [social-vertical-9x16.md](./templates/social-vertical-9x16.md) — Vídeo vertical 9:16 para Reels/TikTok/Shorts (20s)
+  - [logo-reveal.md](./templates/logo-reveal.md) — Logo Reveal por montagem de fragmentos (90 BPM, 10s)
+  - [business-explainer-5-scenes.md](./templates/business-explainer-5-scenes.md) — Business Explainer em 5 cenas (30s)
+  - [recipe-product-explainer.md](./templates/recipe-product-explainer.md) — Recipe / Product Pour Explainer (100 BPM, 1:1)
 
 ## 2. AI × Leaders (`ai-x-leaders.com/en/prompt/`) — 94 itens
 
@@ -21,7 +27,7 @@ Coleção completa com **342 prompts, skills e templates públicos** de motion g
 - **Claude.ai / Claude Desktop:** faça upload de [claude-skill/prompt-motion.zip](./claude-skill/prompt-motion.zip) em **Settings → Capabilities → Skills**.
 - **Claude Code (via GitHub):**
   ```bash
-  npx skills add <seu-usuario>/<seu-repo> --skill prompt-motion
+  npx skills add raphismkt/video-motion --skill prompt-motion
   ```
 - **Claude Code (local):** copie [skills/prompt-motion/](./skills/prompt-motion) para `~/.claude/skills/prompt-motion`.
 

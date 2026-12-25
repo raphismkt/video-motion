@@ -94,3 +94,70 @@ Single HTML file with window.seek(t) (or Remotion if reusing existing React comp
 Render keyframes per shot first, inspect visually, then render 60fps MP4 with beat-synced audio.
 </build>
 ```
+
+---
+
+## Template 4: Product Film / Website Showreel (Through-line Object, 15–40s)
+
+Best for: SaaS launches and website showreels using one through-line object (cursor, button, logo mark, data point) that transforms across every scene while the real UI is rebuilt as vector layers.
+
+```text
+<direction>
+Pick one through-line object from the product itself (cursor, key button, logo mark, or data point) and make every scene a transformation of it: starts in the UI, changes shape/role in each scene, and becomes the logo on the end card.
+Rebuild the real UI as vector layers so parts move independently; never slide a flat screenshot in. A cursor drives clicks/drags, and the camera zooms screen-studio style (continuous push 1.0 → 1.04 across each scene, starting each scene at the previous zoom).
+120 BPM. Hook (bar 1): problem in 3–5 words interrupted by the through-line object. Middle: 3–4 product moments. Payoff: strongest moment on the biggest beat → logo + 1-line CTA.
+Gotchas: Measure element positions at runtime for match cuts. Never put will-change on anything the camera scales. Give outgoing and incoming text separate timing.
+</direction>
+```
+
+---
+
+## Template 5: Social Vertical Video (9:16 — 1080x1920, 20s)
+
+Best for: Reels, TikTok, and YouTube Shorts designed to stop the scroll in 1 second and work with sound off.
+
+```text
+<direction>
+20-second vertical 1080x1920 social promo at 120 BPM.
+Hook in beat 1, one capability per bar (each growing out of the last), big readable captions that work with sound off, synced Web Audio soundtrack, end on brand name + CTA.
+Single HTML file with window.seek(t), Playwright 60fps + 3-subframe ffmpeg tmix motion blur.
+</direction>
+```
+
+---
+
+## Template 6: Logo Reveal (Fragment Assembly — 90 BPM, 10s)
+
+Best for: Brand intros/outros using the real attached SVG logo.
+
+```text
+<direction>
+10-second logo reveal at 90 BPM: abstract fragments of the real attached SVG logo assemble piece by piece (slow at first, faster each bar) and resolve inevitably into the exact logo on a downbeat, holding for 1 bar.
+Palette: the logo's own colors only. Never redraw the logo from memory. Soft procedural textures building to one clean impact hit.
+</direction>
+```
+
+---
+
+## Template 7: Business Explainer (5 Scenes, 30s)
+
+Best for: Commercial pitch videos in 5 acts.
+
+```text
+<direction>
+30-second animated business explainer at 120 BPM in 5 equal scenes (each morphing out of the previous):
+1. Customer's problem → 2. What the product does → 3. How it works in 3 steps (1 beat each) → 4. One concrete proof point → 5. Brand name + CTA.
+</direction>
+```
+
+---
+
+## Template 8: Recipe / Product Pour Explainer (100 BPM, 1080x1080, 30s)
+
+Best for: Food, beverage, cosmetics, or step-by-step physical product assembly.
+
+```text
+<direction>
+30-second 1080x1080 explainer at 100 BPM: keep the vessel/container anchored in the same spot throughout; one ingredient/step per bar with crisp liquid/level rise and clean measurements beside it; camera eases in for the finishing garnish; procedural Web Audio pour/ice/clink SFX under light music.
+</direction>
+```
