@@ -86,3 +86,4 @@ Load these only when needed for the current task:
 - `references/recipes.md` — Battle-tested recipes by category (Product UI, Kinetic Type, 3D/WebGL, Diagrams/Data, Vertical Reels, Audio Sync) + companion open-source skills.
 - `references/catalog-index.md` — Complete 248-entry index from `prompt-motion.com` to draw style and structural inspiration from.
 - `references/ai-x-leaders-index.md` — Complete 94-entry index from `ai-x-leaders.com/en/prompt/` (covering Blender Python, Three.js, GLSL, Explainers, Launch Films, and multi-model benchmarks).
+- `references/tiktok-30-index.md` — 30 curated, code-recreatable TikTok motion styles (SaaS UI, Kinetic Type, Apple-Style Minimal, Logo Reveals, Bento UI, Editorial Explainers).
