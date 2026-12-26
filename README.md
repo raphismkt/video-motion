@@ -23,7 +23,13 @@ Coleção completa com **342 prompts, skills e templates públicos** de motion g
 - **[ai-x-leaders/prompts/](./ai-x-leaders/prompts/)** — Arquivos individuais `001-*.md` até `094-*.md`.
 - **[ai-x-leaders/prompts.json](./ai-x-leaders/prompts.json)** — Base estruturada em JSON.
 
-## 3. Claude Skill (`prompt-motion`)
+## 3. Lemo-Opuscar (`lemomo-ai/lemo-opuscar`) — 99 estilos de motion completos
+
+- **[lemo-opuscar/styles/](./lemo-opuscar/styles/)** — **99 estilos completos de motion** (+ `_template`), cada um com `STYLE.md`, `style.json`, demos executáveis em código (`HTML/JS/Three.js/Canvas/Python`), engines, trilhas e stills de referência (ex.: `glass-product`, `dark-keynote`, `desktop-flythrough`, `living-screencast`, `swiss-motion`, `risograph`, `blueprint`, `cel-anime-80s`, `hologram-hud`, `teardown`, `woodcut` e mais).
+- **[lemo-opuscar/DIRECTOR.md](./lemo-opuscar/DIRECTOR.md)** e **[lemo-opuscar/TECHNIQUE.md](./lemo-opuscar/TECHNIQUE.md)** — Guias de direção e técnicas de renderização.
+- **[lemo-opuscar/core/](./lemo-opuscar/core/)** e **[lemo-opuscar/styleboard/](./lemo-opuscar/styleboard/)** — Núcleo de renderização e painel visual de estilos.
+
+## 4. Claude Skill (`prompt-motion`)
 
 - **Claude.ai / Claude Desktop:** faça upload de [claude-skill/prompt-motion.zip](./claude-skill/prompt-motion.zip) em **Settings → Capabilities → Skills**.
 - **Claude Code (via GitHub):**
