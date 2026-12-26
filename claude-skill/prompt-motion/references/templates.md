@@ -180,3 +180,23 @@ Tilted glass pills, cards, progress rings, a typed field and a hand cursor act o
 Cut on the pauses of the narration. End on logo, name and call to action, held 3 to 4 s.
 </direction>
 ```
+
+---
+
+## Template 9: Viral Light-Mode 9:16 Motion Reel (Apple UI + Dot-Grid 2.5D + Liquid Morph)
+
+Best for: High-retention TikTok / Reels / Shorts ads & agency promos combining native iOS UI micro-proofs, 2.5D dot-grid card depth with vertical node timelines, and liquid metaball logo lockups.
+
+```text
+<direction>
+18–20s vertical 1080x1920 reel at 112 BPM on a clean light-mode canvas (#F5F5F7 with subtle 1px dot-matrix grid and faint dashed corner arcs), #1D1D1F charcoal ink, muted #86868B setup words, and ONE bold hero accent color (+ Emerald #00C853 only for checkmarks).
+Key signature moves (zero hard cuts):
+1. Hook: directional motion-blurred entrance into a native proof UI card (receipt/metric) flanked by out-of-focus bokeh badges.
+2. 2.5D Card: glossy rounded hero card with giant tight-tracked typography layered BEHIND a high-contrast B&W subject cutout.
+3. Vertical Node Timeline: crisp accent line draws downward from the card's bottom edge, popping 3–4 circular nodes on the beat.
+4. Native UI Proof: optical Gaussian rack-focus text pull into animated iOS toggles or iMessage chat + file delivery card.
+5. Signature Morph: hero card collapses and morphs into an inline glossy pill badge completing the closing headline.
+6. End Lockup: 2D liquid metaball/vector splash coalesces into the brand mark with snappy overshoot, ready to loop.
+Keep all critical visuals inside the 9:16 safe zone (avoid bottom 20% and right 12%).
+</direction>
+```
