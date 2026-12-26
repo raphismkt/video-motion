@@ -49,3 +49,21 @@ If the user wants specialized companion skills in Claude Code:
 6. **Product Film Skill** (Remotion launch film using your repo's real components):
    `/plugin marketplace add Rieranthony/product-film-skill`
    `/plugin install product-film@product-film-skill`
+
+---
+
+## Recommended Video & Claude Code Ecosystem Tools (From TikTok Studies)
+
+### 5 Free Tools for Making Videos with Claude (`@mateus.curta.ia`)
+1. **Gemini Video/Audio Vision for Claude:** `https://github.com/bradautomates/claude-video`
+2. **GSAP Official Skills (8 skills):** `https://github.com/greensock/gsap-skills`
+3. **Motion Skills (56 skills / 19 packages):** `https://github.com/iart-ai/motion-skills/`
+4. **Claude Mem (project memory for fonts, palette, anti-patterns):** `https://github.com/thedotmack/claude-mem`
+5. **Impeccable (anti-AI-slop design polish):** `https://github.com/pbakaus/impeccable`
+
+### 5 Open-Source Plugins Before Using Claude Code (`@mateus.curta.ia`)
+1. **Playwright** (Microsoft) — live browser inspection & visual testing
+2. **OmniRoute** — multi-model/provider fallback routing
+3. **Headroom** — context & token compression
+4. **Humanizer** (`@blader`) — de-AI-ifying copy based on Wikipedia's AI writing signals
+5. **Marketing Skills** (Corey Haines) — copy, SEO, ads, and email workflows

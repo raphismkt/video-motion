@@ -200,3 +200,50 @@ Key signature moves (zero hard cuts):
 Keep all critical visuals inside the 9:16 safe zone (avoid bottom 20% and right 12%).
 </direction>
 ```
+
+---
+
+## Template 10: Editorial Listicle 9:16 (Alternating Dark ↔ Light + Micro-UI Cards)
+
+Best for: High-retention educational/tutorial listicles ("5 free tools...", "4 steps...") using bespoke SaaS micro-UI widgets instead of raw screen recordings.
+
+```text
+<direction>
+35–44s vertical 1080x1920 reel at ~120 BPM strictly alternating Dark Mode (#0B0708 + radial #5A131A crimson vignette) and Warm Light Mode (#F5F1F0 + faint #EEDADB corner blush) per chapter.
+Strict 4-color palette (#0B0708, #FAF7F5, #5A131A, #E6393F) + #1E6F4E only for status pills ("✓ oficial", "• ativa").
+Typography: Inter Tight 500–600 + coral-red italic editorial serif (Instrument Serif Italic) for single emphasis words; word-by-word Gaussian blur-to-focus captions in the upper third above a locked-center UI card stage.
+Persistent top HUD: N+2 thin story progress segments (active = #E6393F) + "• CHAPTER" micro-label.
+Animate bespoke micro-UI cards (filmstrip + waveform, live GSAP easing curves, micro-icon grid, token inspector, browser critique wireframe, DM link card) from clean skeleton bars into populated states with power3.out / expo.out easing and solid #E6393F vertical block wipes.
+</direction>
+```
+
+---
+
+## Template 11: Dark Cockpit 3D Props & Visual Metaphors 9:16 (F1 / Hardware Aesthetic)
+
+Best for: Authority tech/AI listicles and launches with a cohesive 100% dark-mode theme, recurring 3D hero object, and instant tactile visual metaphors.
+
+```text
+<direction>
+35–45s vertical 1080x1920 reel at ~120 BPM in 100% Dark Mode (#060608 obsidian + #2A070A/#4A0B10 crimson radial glow + red bokeh in deep Z-planes).
+Accent: Signal Coral-Red (#FF2E38) with tight neon rim glow on borders/icons/keycaps; pure crisp white (#F8F8FA) ONLY on tactile paper/card props (torn zig-zag receipt, printed task slip, clean message card) for high contrast.
+Recurring hero object: 3D beveled cube + glossy black 3D-beveled keycap tiles over a checkered start line with 5-light F1 start gantry in the hook.
+Typography: Top 7-segment HUD ("• 1 // ITEM NAME") + upper-third white sans (Inter) mixed INLINE with red italic editorial serif (Instrument Serif Italic) on key verbs, revealed via blur-to-focus.
+Transitions: Z-axis rack-focus pushing foreground UI/paper props into sharp focus while 3D keycaps soften into crimson bokeh; CTA ends on a 3D cursor typing the trigger word into a glowing red-rimmed comment capsule + DM notification card.
+</direction>
+```
+
+---
+
+## Template 12: Dark-Void Luxury SaaS UI Morph Showcase (1:1 Square, 2.5D Camera Tilt)
+
+Best for: Silky 15–18s 1:1 square SaaS/app showcases, portfolio edits, and Dribbble-style After Effects 2.5D UI reels.
+
+```text
+<direction>
+16–18s square 1440x1440 showcase at 125 BPM in pure dark void (#060608) with zero background grids and state-reactive radial ambient glows (Brand Blurple/Indigo → Warm Amber → Emerald Green #23A55A → Pure White bloom on closing wordmark).
+Zero hard cuts: continuous UI morphs (app icon with red "1" badge → 3D-tilted chat + foreground composer bar with Z-depth parallax & DOF blur → glowing emerald CTA pill → 2-avatar active call with animated emerald speaking-ring arc → centered glowing wordmark).
+Signature transitions: Comet Collapse (colored light-streak trail) and Pinpoint Spark Morph (UI collapses to a single glowing 1px spark before blooming into the next component).
+Easing: heavy exponential speed-graph ease-out (snappy acceleration into long, buttery deceleration) with 4-subframe ffmpeg tmix motion blur.
+</direction>
+```
